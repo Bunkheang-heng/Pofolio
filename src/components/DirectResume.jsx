@@ -103,7 +103,7 @@ export default function DirectResume() {
               </a>
               <a href="/trading/" className="contact-item">
                 <span className="contact-label">Trading World:</span>
-                <strong>ben10-fx.trade ↗</strong>
+                <strong>Trading portfolio ↗</strong>
               </a>
             </div>
 
