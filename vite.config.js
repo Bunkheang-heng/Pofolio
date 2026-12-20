@@ -35,8 +35,18 @@ function servePortfolioPages(server) {
   });
 }
 
+// Absolute site URL for canonical and link-preview tags (crawlers need full URLs).
+// Set SITE_URL to override; on Vercel the production domain is picked up automatically.
+function resolveSiteUrl(env) {
+  const explicit = env.SITE_URL || process.env.SITE_URL;
+  const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+  const url = explicit || (vercel ? `https://${vercel}` : "");
+  return url.replace(/\/+$/, "");
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
+  const siteUrl = resolveSiteUrl(env);
   if (env.SEALION_API_KEY) process.env.SEALION_API_KEY = env.SEALION_API_KEY;
   if (env.SEALION_MODEL) process.env.SEALION_MODEL = env.SEALION_MODEL;
 
@@ -53,6 +63,10 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: "site-url",
+        transformIndexHtml: (html) => html.replaceAll("__SITE_URL__", siteUrl),
+      },
       {
         name: "portfolio-pages",
         configureServer: servePortfolioPages,
