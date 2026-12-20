@@ -26,7 +26,8 @@ html {
 #approach,
 #strategies,
 #development,
-#trading-projects,
+#work,
+#credentials,
 #playbook,
 #mindset,
 #trading-contact {
@@ -2222,426 +2223,99 @@ img, svg {
   }
 }
 
-/* ---------- Credentials (trading certificates) ---------- */
-.trade-credentials {
-  border-bottom: 1px solid var(--trade-line);
-}
-
-.credential-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
-}
-
-.credential-card {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #ffffff24;
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--trade-surface);
-  transition: border-color .2s, transform .2s;
-}
-
-.credential-card:hover {
-  border-color: var(--trade-lime);
-  transform: translateY(-4px);
-}
-
-.credential-top {
+/* ---------- Hero proof badge (funded trader) ---------- */
+.hero-proof {
+  position: absolute;
+  left: 0;
+  bottom: 28px;
+  z-index: 2;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
-  padding: 20px 25px;
-  font-family: var(--trade-mono);
-  font-size: 9px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--trade-muted);
-}
-
-.credential-top time {
-  color: var(--trade-lime);
-}
-
-.credential-frame {
-  display: flex;
-  height: 360px;
-  padding: 26px;
-  background:
-    radial-gradient(circle at 30% 20%, #c6f36b14, transparent 60%),
-    var(--trade-bg);
-  border-top: 1px solid var(--trade-line);
-  border-bottom: 1px solid var(--trade-line);
-  overflow: hidden;
-}
-
-.credential-frame img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: contain;
-  filter: drop-shadow(0 18px 30px #0000008c);
-  transition: transform .35s ease;
-}
-
-.credential-card:hover .credential-frame img {
-  transform: scale(1.03);
-}
-
-.credential-frame:focus-visible {
-  outline: 2px solid var(--trade-lime);
-  outline-offset: -4px;
-}
-
-.credential-copy {
-  padding: 25px 25px 28px;
-}
-
-.credential-issuer {
-  font-family: var(--trade-mono);
-  font-size: 10px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--trade-lime);
-  margin-bottom: 10px;
-}
-
-.credential-copy h3 {
-  font-size: 27px;
-  font-weight: 400;
-  line-height: 1.15;
-  letter-spacing: -.05em;
-}
-
-.credential-detail {
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--trade-muted);
-  margin-top: 12px;
-}
-
-.credential-links {
-  margin-top: auto;
-  display: flex;
-  flex-wrap: wrap;
-  border-top: 1px solid var(--trade-line);
-}
-
-.credential-links a {
-  flex: 1 1 50%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 17px 25px;
-  font-size: 11px;
+  max-width: calc(100% - 16px);
+  padding: 9px 14px 9px 9px;
+  border: 1px solid #c6f36b59;
+  border-radius: 8px;
+  background: #101411d9;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px #00000080;
   color: var(--trade-text);
   text-decoration: none;
-  transition: color .2s, background .2s;
-}
-
-.credential-links a + a {
-  border-left: 1px solid var(--trade-line);
-}
-
-.credential-links a > span {
-  color: var(--trade-lime);
-  font-size: 18px;
-}
-
-.credential-links a:hover,
-.credential-links a:focus-visible {
-  color: var(--trade-lime);
-  background: #c6f36b0a;
-}
-
-@media (max-width: 800px) {
-  .credential-grid {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-  .credential-frame {
-    height: 300px;
-    padding: 20px;
-  }
-}
-
-@media (max-width: 560px) {
-  .credential-top,
-  .credential-copy,
-  .credential-links a {
-    padding-left: 18px;
-    padding-right: 18px;
-  }
-  .credential-frame {
-    height: 250px;
-    padding: 16px;
-  }
-  .credential-copy h3 {
-    font-size: 23px;
-  }
-  .credential-links a + a {
-    border-left: 0;
-    border-top: 1px solid var(--trade-line);
-  }
-  .credential-links a {
-    flex-basis: 100%;
-  }
-}
-
-/* ---------- Live products (trading websites) ---------- */
-.trade-sites {
-  border-bottom: 1px solid var(--trade-line);
-}
-
-.site-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 25px;
-}
-
-.site-card {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  border: 1px solid #ffffff24;
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--trade-surface);
-  color: inherit;
-  text-decoration: none;
   transition: border-color .2s, transform .2s;
 }
 
-.site-card:hover,
-.site-card:focus-visible {
+.hero-proof:hover,
+.hero-proof:focus-visible {
   border-color: var(--trade-lime);
-  transform: translateY(-4px);
+  transform: translateY(-3px);
 }
 
-.site-card:focus-visible {
+.hero-proof:focus-visible {
   outline: 2px solid var(--trade-lime);
   outline-offset: 3px;
 }
 
-.site-browser {
-  margin: 20px 20px 0;
-  border: 1px solid var(--trade-line);
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--trade-bg);
-  box-shadow: 0 18px 40px #00000066;
-}
-
-.site-browser-bar {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 9px 12px;
-  border-bottom: 1px solid var(--trade-line);
-  background: #0c0f0d;
-}
-
-.site-browser-dots {
-  display: flex;
-  gap: 5px;
+.trade-trader-photo .hero-proof img {
+  width: 40px;
+  height: 50px;
+  max-height: none;
   flex-shrink: 0;
-}
-
-.site-browser-dots i {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #ffffff2e;
-}
-
-.site-browser-url {
-  flex: 1;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  padding: 4px 10px;
-  border-radius: 3px;
-  background: #ffffff0d;
-  font-family: var(--trade-mono);
-  font-size: 9px;
-  color: var(--trade-muted);
-}
-
-.site-browser-view {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-}
-
-.site-browser-view img {
-  display: block;
-  width: 100%;
-  height: 100%;
   object-fit: cover;
-  object-position: top center;
-  transition: transform .45s ease;
+  border-radius: 4px;
+  filter: none;
+  transform: none;
 }
 
-.site-card:hover .site-browser-view img {
-  transform: scale(1.04);
-}
-
-.site-mock {
-  height: 100%;
+.hero-proof-copy {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 12px;
-  padding: 7% 9%;
-  background:
-    radial-gradient(circle at 85% 15%, #e3b33b26, transparent 45%),
-    linear-gradient(135deg, #1e2738, #121826);
+  gap: 2px;
+  min-width: 0;
 }
 
-.site-mock-brand {
+.hero-proof-label {
   font-family: var(--trade-mono);
-  font-size: 10px;
-  letter-spacing: .18em;
-  color: #e3b33b;
+  font-size: 9px;
+  letter-spacing: .1em;
+  color: var(--trade-lime);
 }
 
-.site-mock-brand small {
-  color: #ffffff80;
-  letter-spacing: .12em;
-}
-
-.site-mock-title {
-  font-size: clamp(17px, 1.6vw, 23px);
-  font-weight: 600;
-  letter-spacing: -.04em;
-  line-height: 1.15;
-  color: #f4f6fb;
-}
-
-.site-mock-modules {
-  display: grid;
-  gap: 6px;
-}
-
-.site-mock-modules span {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 7px 10px;
-  border: 1px solid #ffffff1a;
-  border-radius: 4px;
-  background: #ffffff08;
-  font-size: 11px;
-  color: #dfe4ee;
-}
-
-.site-mock-modules b {
-  font-family: var(--trade-mono);
+.hero-proof-copy strong {
+  font-size: 15px;
   font-weight: 500;
-  font-size: 9px;
-  color: #e3b33b;
+  letter-spacing: -.03em;
 }
 
-.site-mock-modules i {
-  margin-left: auto;
-  font-style: normal;
-  font-size: 8px;
-  color: #ffffff73;
-}
-
-.site-copy {
-  padding: 24px 25px 28px;
-}
-
-.site-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+.hero-proof-copy small {
   font-family: var(--trade-mono);
   font-size: 9px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
   color: var(--trade-muted);
 }
 
-.site-live {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+.hero-proof-arrow {
+  margin-left: 6px;
   color: var(--trade-lime);
-}
-
-.site-copy h3 {
-  margin-top: 16px;
-  font-size: 29px;
-  font-weight: 400;
-  letter-spacing: -.05em;
-}
-
-.site-title {
-  margin-top: 4px;
-  font-size: 14px;
-  color: var(--trade-lime);
-  letter-spacing: -.02em;
-}
-
-.site-detail {
-  font-family: "DM Sans", sans-serif;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--trade-muted);
-  margin-top: 12px;
-}
-
-.site-bottom {
-  margin-top: auto;
-  padding: 17px 25px;
-  border-top: 1px solid var(--trade-line);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 11px;
-}
-
-.site-bottom > span {
-  color: var(--trade-lime);
-  font-size: 18px;
-}
-
-@media (max-width: 1000px) {
-  .site-grid {
-    grid-template-columns: 1fr;
-    max-width: 620px;
-  }
+  font-size: 16px;
 }
 
 @media (max-width: 560px) {
-  .site-browser {
-    margin: 16px 16px 0;
+  .hero-proof {
+    bottom: 16px;
+    gap: 10px;
+    padding: 7px 12px 7px 7px;
   }
-  .site-copy,
-  .site-bottom {
-    padding-left: 18px;
-    padding-right: 18px;
+  .trade-trader-photo .hero-proof img {
+    width: 34px;
+    height: 42px;
   }
-  .site-copy h3 {
-    font-size: 25px;
+  .hero-proof-copy strong {
+    font-size: 13px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .site-card,
-  .site-browser-view img,
-  .credential-card,
-  .credential-frame img {
+  .hero-proof {
     transition: none;
   }
 }

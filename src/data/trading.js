@@ -34,8 +34,8 @@ export const tradingCertificates = [
     detail:
       "Cleared the challenge stage of the Atmos evaluation with strong capital management, solid risk control, and consistent profitability throughout the evaluation period.",
     tags: ["Prop firm", "Risk control", "Funded"],
-    file: "/trading_certificate/atmost_fund.jpeg",
-    preview: "/trading_certificate/preview/atmost_fund.jpg",
+    file: "/trading_certificate/atmos-funded.jpeg",
+    preview: "/trading_certificate/preview/atmos-funded.jpg",
     orientation: "portrait",
   },
   {
